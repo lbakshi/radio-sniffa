@@ -1,0 +1,337 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FE139DB777AA1F33198F7A19 /* ConnectomeView.json in Resources */ = {isa = PBXBuildFile; fileRef = FE139DB777AA1F33198F7A20 /* ConnectomeView.json */; };
+		FE139DB777AA1F33198F7A14 /* ScentGuidance.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE139DB777AA1F33198F7A15 /* ScentGuidance.swift */; };
+		FE139DB777AA1F33198F7A16 /* FlyAxes.json in Resources */ = {isa = PBXBuildFile; fileRef = FE139DB777AA1F33198F7A17 /* FlyAxes.json */; };
+		FE139DB777AA1F33198F7A12 /* LiveSurvey.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE139DB777AA1F33198F7A13 /* LiveSurvey.swift */; };
+		3C4C926323AEEA4C051AB2BB /* SignalFit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF31C6CE3FCA0AF88994B4F /* SignalFit.swift */; };
+		D4C4E0BF9E1FF79818DC6732 /* RoomPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 418D983998685D9432705F30 /* RoomPreview.swift */; };
+		DE2C0189B17A813599D6E8F4 /* SurfaceCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBF000DE9A8966262329BECD /* SurfaceCapture.swift */; };
+		DEC0DF87B96CC7F3D8F77D05 /* RoomScentApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5DC818E90FAC188FFE2450 /* RoomScentApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FE139DB777AA1F33198F7A20 /* ConnectomeView.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = ConnectomeView.json; sourceTree = "<group>"; };
+		FE139DB777AA1F33198F7A15 /* ScentGuidance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScentGuidance.swift; sourceTree = "<group>"; };
+		FE139DB777AA1F33198F7A17 /* FlyAxes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = FlyAxes.json; sourceTree = "<group>"; };
+		FE139DB777AA1F33198F7A13 /* LiveSurvey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveSurvey.swift; sourceTree = "<group>"; };
+		418D983998685D9432705F30 /* RoomPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomPreview.swift; sourceTree = "<group>"; };
+		5FF31C6CE3FCA0AF88994B4F /* SignalFit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignalFit.swift; sourceTree = "<group>"; };
+		8E5DC818E90FAC188FFE2450 /* RoomScentApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomScentApp.swift; sourceTree = "<group>"; };
+		CBF000DE9A8966262329BECD /* SurfaceCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SurfaceCapture.swift; sourceTree = "<group>"; };
+		D4ED9724AE3150C14DA3E765 /* RoomScent.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RoomScent.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		6143794A6F0A2B64FFA59EAC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D4ED9724AE3150C14DA3E765 /* RoomScent.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		96A917BE3B530BB3BA775BFA /* RoomScent */ = {
+			isa = PBXGroup;
+			children = (
+				418D983998685D9432705F30 /* RoomPreview.swift */,
+				8E5DC818E90FAC188FFE2450 /* RoomScentApp.swift */,
+				5FF31C6CE3FCA0AF88994B4F /* SignalFit.swift */,
+				CBF000DE9A8966262329BECD /* SurfaceCapture.swift */,
+				FE139DB777AA1F33198F7A13 /* LiveSurvey.swift */,
+				FE139DB777AA1F33198F7A15 /* ScentGuidance.swift */,
+				FE139DB777AA1F33198F7A17 /* FlyAxes.json */,
+				FE139DB777AA1F33198F7A20 /* ConnectomeView.json */,
+			);
+			path = RoomScent;
+			sourceTree = "<group>";
+		};
+		AACED8B0E6BC8BC61E5094BF = {
+			isa = PBXGroup;
+			children = (
+				96A917BE3B530BB3BA775BFA /* RoomScent */,
+				6143794A6F0A2B64FFA59EAC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB7C91B579BD8F8921970A5E /* RoomScent */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C733CF64DE233FECE93A670 /* Build configuration list for PBXNativeTarget "RoomScent" */;
+			buildPhases = (
+				2A7AB600B2CFD8E12F0E4DD7 /* Sources */,
+				FE139DB777AA1F33198F7A18 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RoomScent;
+			packageProductDependencies = (
+			);
+			productName = RoomScent;
+			productReference = D4ED9724AE3150C14DA3E765 /* RoomScent.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D87B94E0CED104F65938702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					AB7C91B579BD8F8921970A5E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 79847AF60129B6EE0A9D7B3A /* Build configuration list for PBXProject "RoomScent" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AACED8B0E6BC8BC61E5094BF;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6143794A6F0A2B64FFA59EAC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AB7C91B579BD8F8921970A5E /* RoomScent */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        FE139DB777AA1F33198F7A18 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (FE139DB777AA1F33198F7A16 /* FlyAxes.json in Resources */, FE139DB777AA1F33198F7A19 /* ConnectomeView.json in Resources */,);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A7AB600B2CFD8E12F0E4DD7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4C4E0BF9E1FF79818DC6732 /* RoomPreview.swift in Sources */,
+				DEC0DF87B96CC7F3D8F77D05 /* RoomScentApp.swift in Sources */,
+				3C4C926323AEEA4C051AB2BB /* SignalFit.swift in Sources */,
+				DE2C0189B17A813599D6E8F4 /* SurfaceCapture.swift in Sources */,
+				FE139DB777AA1F33198F7A12 /* LiveSurvey.swift in Sources */,
+				FE139DB777AA1F33198F7A14 /* ScentGuidance.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2C29D14CD6B792302696F414 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Radio Sniffa";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Measure nearby Bluetooth signals during a room scan.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan the room with the camera and LiDAR.";
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.radiosniffa.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8C1EC08325CE27836EA3D0C4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		8F9E78CA1F24807D15C2F217 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9BA5BB13C651FD59A4A4DEDF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Radio Sniffa";
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Measure nearby Bluetooth signals during a room scan.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Scan the room with the camera and LiDAR.";
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.radiosniffa.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		79847AF60129B6EE0A9D7B3A /* Build configuration list for PBXProject "RoomScent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C1EC08325CE27836EA3D0C4 /* Debug */,
+				8F9E78CA1F24807D15C2F217 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7C733CF64DE233FECE93A670 /* Build configuration list for PBXNativeTarget "RoomScent" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BA5BB13C651FD59A4A4DEDF /* Debug */,
+				2C29D14CD6B792302696F414 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4D87B94E0CED104F65938702 /* Project object */;
+}

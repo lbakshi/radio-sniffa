@@ -1,0 +1,234 @@
+{
+  "dataset": "FlyWire FAFB v783",
+  "nodes": [
+    {
+      "id": "720575940617207185",
+      "tier": 0,
+      "kind": "friendly",
+      "label": "DL5_adPN"
+    },
+    {
+      "id": "720575940620925643",
+      "tier": 1,
+      "kind": "relay",
+      "label": "CB2667"
+    },
+    {
+      "id": "720575940628695043",
+      "tier": 2,
+      "kind": "relay",
+      "label": "CRE011"
+    },
+    {
+      "id": "720575940634258146",
+      "tier": 3,
+      "kind": "relay",
+      "label": "IB010"
+    },
+    {
+      "id": "720575940641305229",
+      "tier": 4,
+      "kind": "left",
+      "label": "DNg02_d"
+    },
+    {
+      "id": "720575940615679282",
+      "tier": 4,
+      "kind": "right",
+      "label": "DNg02_h"
+    },
+    {
+      "id": "720575940630546540",
+      "tier": 0,
+      "kind": "background",
+      "label": "V_ilPN"
+    },
+    {
+      "id": "720575940623581930",
+      "tier": 1,
+      "kind": "relay",
+      "label": "LHPD4c1"
+    },
+    {
+      "id": "720575940626143806",
+      "tier": 0,
+      "kind": "background",
+      "label": "V_ilPN"
+    },
+    {
+      "id": "720575940631381212",
+      "tier": 1,
+      "kind": "relay",
+      "label": "LHPV9b1"
+    },
+    {
+      "id": "720575940639080765",
+      "tier": 0,
+      "kind": "friendly",
+      "label": "DL5_adPN"
+    },
+    {
+      "id": "720575940633984924",
+      "tier": 1,
+      "kind": "relay",
+      "label": "LHAV1a1"
+    },
+    {
+      "id": "720575940626818085",
+      "tier": 2,
+      "kind": "relay",
+      "label": "PVLP141"
+    },
+    {
+      "id": "720575940616826380",
+      "tier": 3,
+      "kind": "relay",
+      "label": "DNb09"
+    },
+    {
+      "id": "720575940625482954",
+      "tier": 4,
+      "kind": "right",
+      "label": "DNg02_e"
+    },
+    {
+      "id": "720575940661114753",
+      "tier": 1,
+      "kind": "relay",
+      "label": "M_imPNl92"
+    },
+    {
+      "id": "720575940633171916",
+      "tier": 2,
+      "kind": "relay",
+      "label": "PLP231"
+    },
+    {
+      "id": "720575940645282158",
+      "tier": 3,
+      "kind": "relay",
+      "label": "LAL200"
+    }
+  ],
+  "edges": [
+    {
+      "from": "720575940617207185",
+      "to": "720575940620925643",
+      "synapses": 24,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940620925643",
+      "to": "720575940628695043",
+      "synapses": 21,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940628695043",
+      "to": "720575940634258146",
+      "synapses": 27,
+      "friendly": true,
+      "background": true
+    },
+    {
+      "from": "720575940634258146",
+      "to": "720575940641305229",
+      "synapses": 48,
+      "friendly": true,
+      "background": true
+    },
+    {
+      "from": "720575940634258146",
+      "to": "720575940615679282",
+      "synapses": 40,
+      "friendly": true,
+      "background": true
+    },
+    {
+      "from": "720575940630546540",
+      "to": "720575940623581930",
+      "synapses": 62,
+      "friendly": false,
+      "background": true
+    },
+    {
+      "from": "720575940623581930",
+      "to": "720575940628695043",
+      "synapses": 29,
+      "friendly": false,
+      "background": true
+    },
+    {
+      "from": "720575940626143806",
+      "to": "720575940631381212",
+      "synapses": 37,
+      "friendly": false,
+      "background": true
+    },
+    {
+      "from": "720575940631381212",
+      "to": "720575940628695043",
+      "synapses": 472,
+      "friendly": false,
+      "background": true
+    },
+    {
+      "from": "720575940639080765",
+      "to": "720575940633984924",
+      "synapses": 37,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940633984924",
+      "to": "720575940626818085",
+      "synapses": 15,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940626818085",
+      "to": "720575940616826380",
+      "synapses": 109,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940616826380",
+      "to": "720575940625482954",
+      "synapses": 35,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940639080765",
+      "to": "720575940661114753",
+      "synapses": 25,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940661114753",
+      "to": "720575940633171916",
+      "synapses": 27,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940633171916",
+      "to": "720575940645282158",
+      "synapses": 32,
+      "friendly": true,
+      "background": false
+    },
+    {
+      "from": "720575940645282158",
+      "to": "720575940641305229",
+      "synapses": 30,
+      "friendly": true,
+      "background": false
+    }
+  ]
+}

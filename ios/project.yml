@@ -1,0 +1,22 @@
+name: RoomScent
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  RoomScent:
+    type: application
+    platform: iOS
+    sources: [RoomScent]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.radiosniffa.app
+        CODE_SIGN_STYLE: Automatic
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Radio Sniffa
+        INFOPLIST_KEY_NSCameraUsageDescription: Scan the room with the camera and LiDAR.
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: Measure nearby Bluetooth signals during a room scan.
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIFileSharingEnabled: YES
+        INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight

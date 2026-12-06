@@ -1,0 +1,15 @@
+# Arbitrary labels on one live scanner stream
+
+This check collected four consecutive eight-second blocks from the Seeed's existing radio stream, without prompting anyone to move the board. It assigned the first two blocks arbitrary labels A and B as teaching data, and the next two A and B as test data. These labels identify time blocks, not measured positions. Physical receiver position, orientation and other source movement were not independently monitored.
+
+The blocks contained 23, 33, 33 and 33 windows. For the two held-out blocks, raw-feature nearest matching returned 1/2 of the arbitrary labels; both the fly-descending and shuffled-descending representations returned 2/2. The majority-label baseline returned 1/2. The test contains only two held-out blocks: 2/2 can happen by chance, from temporal drift, or from uncontrolled changes. It does not show that the device was actually stationary, that the representations distinguish locations, or that one method is superior. It does show why a correct-looking score on a few samples is insufficient evidence for position recognition.
+
+Only aggregate counts were saved in `stationary-control-result.json`; individual radio readings and pseudonymous identifiers remained in process memory. Reproduction requires the running scanner: `OPENBLAS_NUM_THREADS=1 python3 validate_stationary_control.py`. The script collects a new uncontrolled 32-second stream; its output does not establish ground-truth stationarity. Real validation needs independently labeled distinct physical positions, randomized repeat visits, and a separate stationary control, all collected in one pseudonym session.
+
+## Similarity guard null check
+
+After adding the experimental guard, we collected eight more consecutive four-second blocks from the same live receiver stream, again without requesting movement or independently monitoring the environment. The first four were treated as teaching data and the last four as held out. We assigned balanced arbitrary A/B labels in all six possible ways to the teaching blocks and independently in all six ways to the test blocks: 36 paired labelings of the **same eight blocks**. The labelings are highly correlated and are not 36 independent experiments.
+
+The guard accepted 60 of the 144 held-out assignments for the fly-descending representation, 132 for shuffled descending and 144 for raw features. Half of each accepted set matched its arbitrary label, as expected from the balanced relabeling symmetry. These are not empirical false-accept rates for unfamiliar real places: the labels have no spatial meaning, the environment was uncontrolled, and the four-second blocks differ from the eight-second UI captures. They do show that the teaching-only threshold can accept arbitrary labels on this stream, so an accepted match cannot by itself establish a different location or a real scent trail.
+
+`stationary-guard-result.json` contains only aggregate counts. Reproduce with `OPENBLAS_NUM_THREADS=1 python3 validate_stationary_guard.py`; it captures a fresh uncontrolled 32-second stream and keeps identifiers and individual observations in memory only.
