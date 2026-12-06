@@ -1,0 +1,24 @@
+{
+  "window_count": 102,
+  "span_seconds": 24.51,
+  "median_window_seconds": 0.243,
+  "missed_window_count": 0,
+  "request_errors": 0,
+  "BLE": {
+    "unique_identifiers_seen": 48,
+    "at_least_eight_samples": 23,
+    "median_within_lifetime_occupancy": 0.358,
+    "median_rssi_sd_db": 2.24,
+    "pooled_observed_to_observed": 0.511,
+    "pooled_missing_to_observed": 0.297
+  },
+  "WIFI": {
+    "unique_identifiers_seen": 46,
+    "at_least_eight_samples": 17,
+    "median_within_lifetime_occupancy": 0.09,
+    "median_rssi_sd_db": 0.6,
+    "pooled_observed_to_observed": 0.0,
+    "pooled_missing_to_observed": 0.092
+  },
+  "limitations": "Uncontrolled 25-second snapshot; device identities retained in memory only. No known target, measured source stationarity, ground-truth position, or independent environmental controls."
+}
