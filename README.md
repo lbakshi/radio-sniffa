@@ -62,7 +62,7 @@ The optional [desktop scanner](experiments/scanner_async/scanner_async.ino) is a
 ### Desktop demo and simulation
 
 ```sh
-python3.11 -m venv .venv
+python3.14 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python experiments/server.py
@@ -89,6 +89,8 @@ xcodebuild -project ios/RoomScent.xcodeproj -scheme RoomScent \
 ./tools/seeed compile
 python -m compileall -q experiments sim/unreal
 ```
+
+Verified build targets include the Seeed beacon with ESP32 core 3.3.10, the unsigned iPhone app with Xcode 27.2, and the Unreal Engine 5.8 Mac editor target. The browser experiment tests cover graph inference, sampling, and synthetic demo replay.
 
 ## Data and scope
 
