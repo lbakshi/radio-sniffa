@@ -8,4 +8,4 @@ if __name__=='__main__':
  wing=[3,4,5,6,7,8];frequency=[11];other=[0,1,2,9,10]
  for label,indices in [('teacher_wings',wing),('teacher_wings_and_frequency',wing+frequency),('teacher_non_wing',other)]:
   r=run('fly',model,net,'wing',indices);r['condition']=label;rows.append(r);print(json.dumps(r),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-channels.json','w') as f:json.dump({'results':rows},f,indent=2)
+  with open('direct-motor-channels.json','w') as f:json.dump({'results':rows},f,indent=2)

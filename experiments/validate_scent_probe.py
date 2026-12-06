@@ -40,4 +40,4 @@ if __name__=='__main__':
    imp=np.array([v for r in rooms for v in r['improvement']]);travel=np.array([v for r in rooms for v in r['travel']])
    row={'kind':kind,'frozen':frozen,'n':len(imp),'mean_improvement_m':float(imp.mean()),'toward':int((imp>0).sum()),'median_travel_m':float(np.median(travel)),'rooms':rooms};all.append(row)
    print(json.dumps({k:v for k,v in row.items() if k!='rooms'}),flush=True)
- with open('outputs/pherom-prototype/scent-probe-results.json','w') as f:json.dump(all,f,indent=2)
+ with open('scent-probe-results.json','w') as f:json.dump(all,f,indent=2)

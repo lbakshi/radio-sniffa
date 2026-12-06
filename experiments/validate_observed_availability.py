@@ -57,4 +57,4 @@ if __name__=='__main__':
     for k in ('total','valid','paired','cosine_sum','wrong_cosine_sum'):r[k]=sum(x[k] for x in data)
     r['mean_cosine_paired']=r['cosine_sum']/max(r['paired'],1);r['mean_wrong_cosine_paired']=r['wrong_cosine_sum']/max(r['paired'],1)
     results.append(r);print(json.dumps({k:v for k,v in r.items() if k!='per_room'}),flush=True)
- with open('outputs/pherom-prototype/observed-availability-results.json','w') as f:json.dump({'results':results,'mask_windows':len(masks)},f,indent=2)
+ with open('observed-availability-results.json','w') as f:json.dump({'results':results,'mask_windows':len(masks)},f,indent=2)

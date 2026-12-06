@@ -16,4 +16,4 @@ if __name__=='__main__':
   model=fit_bounded(features[:600],y[:600]);pred=np.stack([model(v) for v in features[600:]])
   err=float(np.sqrt(np.mean((pred-y[600:])**2)));flight=run(kind,model,net,'wing')
   row={'kind':kind,'feature_clip_standard_deviations':3,'offline_rmse':err,'flight':flight};out['results'].append(row);print(json.dumps(row),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-bounded.json','w') as f:json.dump(out,f,indent=2)
+  with open('direct-motor-bounded.json','w') as f:json.dump(out,f,indent=2)

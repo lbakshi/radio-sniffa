@@ -66,5 +66,5 @@ if __name__=='__main__':
   results[name+'_descending_readout']=assess(features,y,split)
  out={'samples':n,'train_samples':split,'test_samples':n-split,'train_interval_s':[round(float(t[0]),4),round(float(t[split-1]),4)],'test_interval_s':[round(float(t[split]),4),round(float(t[-1]),4)],
   'results':results,'limitations':'Offline time-split imitation on one teacher-controlled flight; no deployment, training across trajectories or physical Seeed data. Feature-to-neuron assignment and ridge readout are invented.'}
- with open('outputs/pherom-prototype/direct-motor-feasibility.json','w') as f:json.dump(out,f,indent=2)
+ with open('direct-motor-feasibility.json','w') as f:json.dump(out,f,indent=2)
  print(json.dumps(out,indent=2),flush=True)

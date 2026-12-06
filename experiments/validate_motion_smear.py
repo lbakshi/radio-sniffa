@@ -45,4 +45,4 @@ if __name__=='__main__':
    for k in ('n','valid','paired','sum_actual','sum_wrong'):row[k]=sum(r[k] for r in rooms)
    row['mean_actual']=row['sum_actual']/max(row['paired'],1);row['mean_wrong']=row['sum_wrong']/max(row['paired'],1)
    out.append(row);print(json.dumps({k:v for k,v in row.items() if k!='rooms'}),flush=True)
- with open('outputs/pherom-prototype/motion-smear-results.json','w') as f:json.dump({'results':out,'mask_windows':len(masks)},f,indent=2)
+ with open('motion-smear-results.json','w') as f:json.dump({'results':out,'mask_windows':len(masks)},f,indent=2)

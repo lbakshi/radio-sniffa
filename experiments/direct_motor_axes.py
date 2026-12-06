@@ -8,4 +8,4 @@ if __name__=='__main__':
  for axis,learner in [('yaw',[3,6]),('roll',[4,7]),('pitch',[5,8])]:
   teacher=[i for i in range(12) if i not in learner]
   r=run('fly',model,net,'wing',teacher);r['learner_axis']=axis;r['learner_action_indices']=learner;rows.append(r);print(json.dumps(r),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-axes.json','w') as f:json.dump({'results':rows},f,indent=2)
+  with open('direct-motor-axes.json','w') as f:json.dump({'results':rows},f,indent=2)

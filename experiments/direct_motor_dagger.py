@@ -42,7 +42,7 @@ if __name__=='__main__':
  for i in range(3):
   evaluation=run('fly',model,net,'reference');evaluation['iteration']=i;results.append(evaluation)
   print(json.dumps({'evaluation':evaluation}),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-dagger.json','w') as f:json.dump({'evaluations':results,'training_rounds':rounds},f,indent=2)
+  with open('direct-motor-dagger.json','w') as f:json.dump({'evaluations':results,'training_rounds':rounds},f,indent=2)
   if i==2:break
   nx,ny,info=gather(model,net,(.2,.5)[i]);rounds.append(info);print(json.dumps({'training':info}),flush=True)
   if not len(nx):break

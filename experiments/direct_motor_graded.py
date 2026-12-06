@@ -21,4 +21,4 @@ if __name__=='__main__':
  results=[];roll=[4,7];teacher_except_roll=[i for i in range(12) if i not in roll]
  for label,teacher in [('all_actions',None),('roll_only',teacher_except_roll)]:
   result=run('fly',model,net,'wing',teacher);result['condition']=label;results.append(result);print(json.dumps(result),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-graded.json','w') as f:json.dump({'offline':offline,'results':results},f,indent=2)
+  with open('direct-motor-graded.json','w') as f:json.dump({'offline':offline,'results':results},f,indent=2)

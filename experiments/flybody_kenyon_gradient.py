@@ -68,4 +68,4 @@ if __name__=='__main__':
  out=[]
  for frozen in (False,True):
   row=trial(frozen);out.append(row);print(json.dumps(row),flush=True)
-  with open('outputs/pherom-prototype/flybody-kenyon-gradient.json','w') as f:json.dump({'results':out},f,indent=2)
+  with open('flybody-kenyon-gradient.json','w') as f:json.dump({'results':out},f,indent=2)

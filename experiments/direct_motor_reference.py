@@ -11,4 +11,4 @@ if __name__=='__main__':
  results=[]
  for kind in ('raw','fly'):
   row=run(kind,models[kind],net,'reference');results.append(row);print(json.dumps(row),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-reference.json','w') as f:json.dump({'offline':offline,'results':results},f,indent=2)
+  with open('direct-motor-reference.json','w') as f:json.dump({'offline':offline,'results':results},f,indent=2)

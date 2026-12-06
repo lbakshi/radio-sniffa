@@ -69,4 +69,4 @@ if __name__=='__main__':
  rows=[]
  for kind in ('teacher','mean','raw','fly'):
   r=run(kind,models.get(kind),net);rows.append(r);print(json.dumps(r),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-rollout.json','w') as f:json.dump({'results':rows},f,indent=2)
+  with open('direct-motor-rollout.json','w') as f:json.dump({'results':rows},f,indent=2)

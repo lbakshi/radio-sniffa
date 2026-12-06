@@ -7,7 +7,7 @@ import re
 import sys
 
 
-PROTO = Path(__file__).resolve().parents[2] / "pherom-prototype"
+PROTO = Path(__file__).resolve().parents[2] / "experiments"
 sys.path.insert(0, str(PROTO))
 from live_circuit import LiveEncoder
 

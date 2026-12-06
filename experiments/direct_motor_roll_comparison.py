@@ -9,4 +9,4 @@ if __name__=='__main__':
  rows=[];roll=[4,7];teacher_except_roll=[i for i in range(12) if i not in roll]
  for label,kind,teacher in [('raw_roll_only','raw',teacher_except_roll),('raw_all_wings','raw',[0,1,2,9,10,11]),('teacher_roll_only','fly',roll)]:
   r=run(kind,models[kind],net,'wing',teacher);r['condition']=label;rows.append(r);print(json.dumps(r),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-roll-comparison.json','w') as f:json.dump({'results':rows},f,indent=2)
+  with open('direct-motor-roll-comparison.json','w') as f:json.dump({'results':rows},f,indent=2)

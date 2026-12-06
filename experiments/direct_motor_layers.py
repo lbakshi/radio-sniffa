@@ -31,5 +31,5 @@ if __name__=='__main__':
  out['results']['raw_inputs']=fit(x,y,split)
  for name,mats,dn in [('fly',actual,D_ORIG),('shuffled',control,D_CONTROL)]:
   for layer,feat in layers(x,mats,dn).items():out['results'][name+'_'+layer]=fit(feat,y,split)
- with open('outputs/pherom-prototype/direct-motor-layers.json','w') as f:json.dump(out,f,indent=2)
+ with open('direct-motor-layers.json','w') as f:json.dump(out,f,indent=2)
  print(json.dumps(out,indent=2),flush=True)

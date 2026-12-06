@@ -8,5 +8,5 @@ if __name__ == '__main__':
         run=trial(frozen=frozen, start=(3.5,2.5), duration=1.5)
         runs.append(run)
         print(json.dumps(run), flush=True)
-    with open('outputs/pherom-prototype/flybody-long-comparison.json','w') as f:
+    with open('flybody-long-comparison.json','w') as f:
         json.dump({'results':runs},f,indent=2)

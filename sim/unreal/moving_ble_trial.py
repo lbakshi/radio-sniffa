@@ -43,7 +43,7 @@ def badness(reading):
 
 class FlyInput:
     def __init__(self):
-        folder = Path(__file__).resolve().parents[2] / "pherom-prototype" / "flywire"
+        folder = Path(__file__).resolve().parents[2] / "experiments" / "flywire"
         layers = []
         for name in ("pn_kc", "kc_mbon"):
             matrix = sparse.load_npz(folder / (name + ".npz")).tocsr()

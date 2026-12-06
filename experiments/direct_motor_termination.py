@@ -8,4 +8,4 @@ if __name__=='__main__':
  rows=[]
  for kind in ('raw','fly'):
   r=run(kind,models[kind],net,'wing');rows.append(r);print(json.dumps(r),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-termination.json','w') as f:json.dump({'results':rows},f,indent=2)
+  with open('direct-motor-termination.json','w') as f:json.dump({'results':rows},f,indent=2)

@@ -10,4 +10,4 @@ if __name__=='__main__':
    for key in ('correct','false','timeout','n'):row[key]=sum(r[key] for r in rooms)
    assert row['correct']+row['false']+row['timeout']==row['n']
    out.append(row);print(json.dumps({k:v for k,v in row.items() if k!='rooms'}),flush=True)
- with open('outputs/pherom-prototype/scent-calibration-results.json','w') as f:json.dump(out,f,indent=2)
+ with open('scent-calibration-results.json','w') as f:json.dump(out,f,indent=2)

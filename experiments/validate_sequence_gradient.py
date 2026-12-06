@@ -123,4 +123,4 @@ if __name__=='__main__':
    rooms=[run(s,kind,frozen) for s in range(18101,18121)];imp=np.array([v for r in rooms for v in r['improvement']]);near=[v for r in rooms for v in r['near']]
    row={'kind':kind,'frozen':frozen,'n':len(imp),'mean_improvement_m':float(imp.mean()),'toward':int((imp>0).sum()),'ever_near':sum(near),'rooms':rooms};out.append(row)
    print(json.dumps({k:v for k,v in row.items() if k!='rooms'}),flush=True)
- with open('outputs/pherom-prototype/sequence-gradient-results.json','w') as f:json.dump(out,f,indent=2)
+ with open('sequence-gradient-results.json','w') as f:json.dump(out,f,indent=2)

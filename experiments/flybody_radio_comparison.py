@@ -10,5 +10,5 @@ if __name__ == '__main__':
             result = trial(frozen=frozen, start=start, duration=.6)
             runs.append(result)
             print(json.dumps(result), flush=True)
-    with open('outputs/pherom-prototype/flybody-radio-comparison.json', 'w') as f:
+    with open('flybody-radio-comparison.json', 'w') as f:
         json.dump({'results': runs, 'note': 'Synthetic stationary radio; low-level flight policy is not connectome-derived.'}, f, indent=2)

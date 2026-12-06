@@ -36,4 +36,4 @@ if __name__=='__main__':
   model,offline=train(features,y);print(json.dumps({'controller':kind,'offline':offline}),flush=True)
   result=run(kind,model,net,'wing');out['results'].append({'controller':kind,'offline':offline,'flight':result})
   print(json.dumps({'flight':result}),flush=True)
-  with open('outputs/pherom-prototype/direct-motor-nonlinear.json','w') as f:json.dump(out,f,indent=2)
+  with open('direct-motor-nonlinear.json','w') as f:json.dump(out,f,indent=2)

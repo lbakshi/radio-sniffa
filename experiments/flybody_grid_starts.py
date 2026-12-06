@@ -4,7 +4,7 @@ from pathlib import Path
 from flybody_radio_loop import trial
 
 if __name__=='__main__':
-    runs=[];out=Path('outputs/pherom-prototype/flybody-grid-starts.json')
+    runs=[];out=Path('flybody-grid-starts.json')
     for start in ((1.5,2.5),(3.5,4.5),(5.5,2.5)):
         for frozen in (False,True):
             result=trial(frozen=frozen,start=start,duration=1.0,teaching='grid')

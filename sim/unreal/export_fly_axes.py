@@ -20,7 +20,7 @@ def main():
     parser.add_argument("tables", type=Path)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
-    graph = Path(__file__).resolve().parents[2] / "pherom-prototype" / "flywire"
+    graph = Path(__file__).resolve().parents[2] / "experiments" / "flywire"
     meta = json.loads((graph / "metadata.json").read_text())
     annotations = args.tables / "consolidated_cell_types.csv.gz"
     types = {row["root_id"]: row["primary_type"] for row in rows(annotations)}

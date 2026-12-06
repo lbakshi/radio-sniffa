@@ -36,3 +36,15 @@ The Gaussian replay shows the recorded Unreal simulation over a camera-colored c
 The replay shows accumulated displacement and marks samples where a LiDAR collision blocks the commanded motion. The two activity axes can keep requesting movement into a surface after the collision sweep stops the body.
 
 Run `python3 render_splat_flight.py FULL_CAMERA_COLORED_ROOMMESH UNREAL_LOG OUTPUT.mp4` with NumPy, SciPy, Pillow and ffmpeg installed to regenerate the video and full-room PLY.
+
+## Regenerate the bundled data
+
+Download `connections.csv.gz`, `classification.csv.gz`, and `consolidated_cell_types.csv.gz` for FAFB v783 from [FlyWire Codex](https://codex.flywire.ai/?dataset=fafb). Keep them together in a local directory. From the repo root:
+
+```sh
+python sim/unreal/export_fly_axes.py /path/to/v783 ios/RoomScent/FlyAxes.json
+python tools/export-connectome-panel.py /path/to/v783 ios/RoomScent/FlyAxes.json ios/RoomScent/ConnectomeView.json
+cp ios/RoomScent/FlyAxes.json sim/unreal/Samples/FlyAxes.json
+```
+
+The bundled artifacts summarize public FlyWire data. Their paths and normalized weights are derived for this prototype. The desktop extractors and their input table provenance are under `experiments/flywire/`.

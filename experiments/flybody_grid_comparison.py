@@ -6,4 +6,4 @@ if __name__=='__main__':
  for frozen in (False,True):
   run=trial(frozen=frozen,start=(3.5,4.5),duration=1.5,teaching='grid')
   runs.append(run);print(json.dumps(run),flush=True)
- with open('outputs/pherom-prototype/flybody-grid-result.json','w') as f:json.dump({'results':runs},f,indent=2)
+ with open('flybody-grid-result.json','w') as f:json.dump({'results':runs},f,indent=2)
